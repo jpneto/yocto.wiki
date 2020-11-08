@@ -29,8 +29,8 @@ Assuming `b` as the top of the stack, `a` below `b`
 
 + c(char) is the value of char in the codebase; ca means c(a)
 + u(n) is the char with codebase n; ua means u(a)
-+ unless stated otherwise, string operators consider a circular codebase; eg. i=(i+1)%256
-
 + Fraction `x` rounds to `⌊x⌋` when needed as int
 + `Map op`/`M op` means map operation `op` over elements of String/List (recursively with lists of lists)
-+ unless stated otherwise, zip/zipWith cycle the smaller list
++ unless stated otherwise, 
+  + zip/zipWith cycle the smaller list
+  + string operators consider a circular codebase; eg. i=(i+1)%256
