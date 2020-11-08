@@ -17,9 +17,9 @@ Assuming `a` as top of stack
 
 ## Binary Functions (Dyads)
 
-|   | Frac × Frac | Frac × Str | Str × Frac | Str × Str | Frac × List | List × Frac | Str × List | List × Str | List × List |
-|---|-------------|------------|------------|-----------|-------------|-------------|------------|------------|-------------|
-|   |             |            |            |           |             |             |            |            |             |
+|   | Frac×Frac | Frac×Str | Str×Frac | Str×Str | Frac×List | List×Frac | Str×List | List×Str | List×List |
+|---|-----------|----------|----------|---------|-----------|-----------|----------|----------|-----------|
+|   |           |          |          |         |           |           |          |          |           |
 
 ## Notes:
 
@@ -27,4 +27,4 @@ Assuming `a` as top of stack
 + ucode(n) is the char with codebase n
 + unless stated, string operators consider a circular codebase (eg, i=(i+1)%256 )
 
-+ `Map op`/`M op` means map operation op over elements of String/List
++ `Map op`/`M op` means map operation `op` over elements of String/List
