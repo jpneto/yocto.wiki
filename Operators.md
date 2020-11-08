@@ -9,7 +9,7 @@
 
 Assuming `a` as top of stack
 
-|   |      Fraction         |          String       |         List          |
+|   |      Fraction         |   String (1 char)     |         List          |
 |---|-----------------------|-----------------------|-----------------------|
 |`↑`| a+1                   | next char in codebase | Map `↑`          |
 |`↓`| a-1                   | prev char in codebase | Map `↓`          |
