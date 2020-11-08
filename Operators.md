@@ -13,7 +13,7 @@ Assuming `a` as top of stack
 |---|-----------------------|-----------------------|-----------------------|
 |`↑`| a+1                   | next char in codebase | Map `↑` a         |
 |`↓`| a-1                   | prev char in codebase | Map `↓` a         |
-|`!`| Factorial of a        | Factorial of cd(a)    | Map `!` a         |
+|`!`| Factorial of a        | Factorial of c(a)     | Map `!` a         |
 |   |         |     |        |
 
 ## Binary Functions (Dyads)
