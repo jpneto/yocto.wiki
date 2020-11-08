@@ -22,13 +22,13 @@ Assuming `b` as top of stack, `a` below `b`
 
 |   |  Frac×Frac  |  Frac×Str  |  Str×Frac  |  Str×Str  |  Frac×List |  List×Frac  |  Str×List  |  List×Str  |  List×List  |
 |---|-------------|------------|------------|-----------|------------|-------------|------------|------------|-------------|
-|`+`|   a+b       | u(a+c(b))  |  ibid.   | u(c(a)+c(b))| M `+a` b   | ibid.       | M `+c(a)` b| ibid.      | M `+` zip(a,b) |
+|`+`|   a+b       | u(a+cb)    |  ibid.     | u(ca+cb)  | M `+a` b   | ibid.       | M `+ca` b  | ibid.      | M `+` zip(a,b) |
 |   |             |            |            |           |            |             |            |            |             |
 
 ## Notes:
 
-+ c(char) is the value of char in the codebase
-+ u(n) is the char with codebase n
++ c(char) is the value of char in the codebase; ca means c(a)
++ u(n) is the char with codebase n; ua means u(a)
 + unless stated, string operators consider a circular codebase; eg. i=(i+1)%256
 
 + Fraction `x` rounds to `⌊x⌋` when needed as int
