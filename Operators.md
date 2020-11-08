@@ -1,3 +1,5 @@
+
+
 ## Nulary Functions (Nilads)
 
 
@@ -9,6 +11,13 @@ Assuming `a` as top of stack
 
 |   |      Fraction         |          String       |         List          |
 |---|-----------------------|-----------------------|-----------------------|
-|`↑`| a+1                   | next char in codebase | apply `↑` to elems    |
-|`↑`|                       |                       |                       |
-|`↑`|                       |                       |                       |
+|`↑`| a+1                   | next char in codebase | map to elems          |
+|`↓`| a-1                   | prev char in codebase | map to elems          |
+|`!`| Factorial of a        | Factorial of code(a)  | map to elems          |
+
+
+## Notes:
+
++ code(char) is the value of char in codebase
++ ucode(n) is the char with codebase n
++ apply for list is 
