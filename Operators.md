@@ -1,4 +1,4 @@
-
+_check notes below for table interpretation_
 
 ## Nulary Functions (Nilads)
 
@@ -13,18 +13,22 @@ Assuming `a` as top of stack
 |---|-----------------------|-----------------------|-----------------------|
 |`↑`| a+1                   | next char in codebase | Map `↑`          |
 |`↓`| a-1                   | prev char in codebase | Map `↓`          |
-|`!`| Factorial of a        | Factorial of code(a)  | Map `!`          |
+|`!`| Factorial of a        | Factorial of cd(a)    | Map `!`          |
 
 ## Binary Functions (Dyads)
 
-|   | Frac×Frac | Frac×Str | Str×Frac | Str×Str | Frac×List | List×Frac | Str×List | List×Str | List×List |
-|---|-----------|----------|----------|---------|-----------|-----------|----------|----------|-----------|
-|   |           |          |          |         |           |           |          |          |           |
+Assuming `b` as top of stack, `a` below `b`
+
+|   |  Frac×Frac  |  Frac×Str  |  Str×Frac  |  Str×Str  |  Frac×List |  List×Frac  |  Str×List  |  List×Str  |  List×List  |
+|---|-------------|------------|------------|-----------|------------|-------------|------------|------------|-------------|
+|`+`|   a+b       | u(a+c(b))  |  ibid.   | u(c(a)+c(b))| M `+`      | ibid.       | M `+` c(a) | ibid.      | M `+` zip(a,b) |
+|   |             |            |            |           |            |             |            |            |             |
 
 ## Notes:
 
-+ code(char) is the value of char in the codebase
-+ ucode(n) is the char with codebase n
++ c(char) is the value of char in the codebase
++ u(n) is the char with codebase n
 + unless stated, string operators consider a circular codebase (eg, i=(i+1)%256 )
 
++ Fraction `x` rounds to `⌊x⌋` when needed as int
 + `Map op`/`M op` means map operation `op` over elements of String/List
