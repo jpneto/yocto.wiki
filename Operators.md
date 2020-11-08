@@ -15,6 +15,10 @@ Assuming `a` as top of stack
 |`↓`| a-1                   | prev char in codebase | map to elems          |
 |`!`| Factorial of a        | Factorial of code(a)  | map to elems          |
 
+## Binary Functions (Dyads)
+
+|   | Frac × Frac | Frac × Str | Str × Frac | Str × Str | Frac × List | List × Frac | Str × List | List × Str | List × List |
+|---|             |            |            |           |             |             |            |            |             |
 
 ## Notes:
 
