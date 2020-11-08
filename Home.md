@@ -1,6 +1,6 @@
 Welcome to the yocto wiki!
 
 
-[Codepage](Codepage.html)
+[Codepage](https://github.com/jpneto/yocto/wiki/Codepage)
 
 TODO
