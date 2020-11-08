@@ -20,4 +20,4 @@ Assuming `a` as top of stack
 
 + code(char) is the value of char in the codebase
 + ucode(n) is the char with codebase n
-+ unless stated, operators are over a circular codebase (apply modulo)
++ unless stated, string operators consider a circular codebase (eg, i=(i+1)%256 )
