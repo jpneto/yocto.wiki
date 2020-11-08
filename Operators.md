@@ -11,9 +11,10 @@ Assuming `a` as top of stack
 
 |   |      Fraction         |   String (1 char)     |         List          |
 |---|-----------------------|-----------------------|-----------------------|
-|`↑`| a+1                   | next char in codebase | Map `↑`          |
-|`↓`| a-1                   | prev char in codebase | Map `↓`          |
-|`!`| Factorial of a        | Factorial of cd(a)    | Map `!`          |
+|`↑`| a+1                   | next char in codebase | Map `↑` a         |
+|`↓`| a-1                   | prev char in codebase | Map `↓` a         |
+|`!`| Factorial of a        | Factorial of cd(a)    | Map `!` a         |
+|   |         |     |        |
 
 ## Binary Functions (Dyads)
 
@@ -21,7 +22,7 @@ Assuming `b` as top of stack, `a` below `b`
 
 |   |  Frac×Frac  |  Frac×Str  |  Str×Frac  |  Str×Str  |  Frac×List |  List×Frac  |  Str×List  |  List×Str  |  List×List  |
 |---|-------------|------------|------------|-----------|------------|-------------|------------|------------|-------------|
-|`+`|   a+b       | u(a+c(b))  |  ibid.   | u(c(a)+c(b))| M `+`      | ibid.       | M `+` c(a) | ibid.      | M `+` zip(a,b) |
+|`+`|   a+b       | u(a+c(b))  |  ibid.   | u(c(a)+c(b))| M `+a` b   | ibid.       | M `+c(a)` b| ibid.      | M `+` zip(a,b) |
 |   |             |            |            |           |            |             |            |            |             |
 
 ## Notes:
