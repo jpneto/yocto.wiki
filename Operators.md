@@ -18,6 +18,6 @@ Assuming `a` as top of stack
 
 ## Notes:
 
-+ code(char) is the value of char in codebase
++ code(char) is the value of char in the codebase
 + ucode(n) is the char with codebase n
-+ apply for list is 
++ unless stated, operators are over a circular codebase (apply modulo)
