@@ -1,6 +1,6 @@
 Welcome to the yocto wiki!
 
-Yöctọ (or for ASCII friends, yocto) is a code-golf programming language.
+Yöctọ (Yocto for ASCII friends) is a code-golf programming language.
 
 Yöctọ is stack-based like 05AB1E, Gaia, Jelly, Stax or Ohm (which were inspirations for this project).
 
