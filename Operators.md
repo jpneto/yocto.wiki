@@ -38,6 +38,11 @@ Assuming `a` as the top of the stack
 |`ḥ`| pass        | pass    | `a[-1]`               | last of list |
 |`ṭ`| pass        | pass    | `a[:-1]`              | init of list |
 |`ḷ`| `1/a` if `a`≠0 else 1 | `a`   | `a[::-1]`     | invert list  |
+|`Ḷ`| `for i in range(a)` <br> &nbsp; `result += pop` <br> `push result`  | --   | --     | pops `a` elems from stack <br> and list them |
+|`ȧ`| `b.insert(0,a)` <br> `push b`  | _ibid._   | _ibid._  | add element at list's head |
+|`ạ`| `b.append(a)` <br> `push b`  | _ibid._   | _ibid._  | add element at list's end |
+|``|   |    |      |  |
+
 
 ## Binary Functions (Dyads)
 
@@ -48,12 +53,16 @@ Assuming `b` as the top of the stack, `a` below `b`
 |`↕`| push `a` <br> push `b` |_ibid._  |_ibid._ |_ibid._ |_ibid._    |_ibid._      |_ibid._     |_ibid._     |_ibid._      |
 |`+`|   `a+b`     | `u.a+cb`  | `u.ca+b`  | `u.ca+cb`| M `+a` `b` | M `+b` `a`  | M `+ca` `b`| M `+cb` `a`| M `+` `zip(a,b)` |
 |`-`|   `a-b`     | `u.a-cb`  | `u.ca-b`  | `u.ca-cb`| M `-a` `b` | M `-b` `a`  | M `-ca` `b`| M `-cb` `a`| M `-` `zip(a,b)` |
-|``|             |            |            |           |             |             |           |            |             |
+|`*`|             |            |            |           |             |             |           |            |             |
+|`÷`|             |            |            |           |             |             |           |            |             |
+|`%`|             |            |            |           |             |             |           |            |             |
+|`/`|             |            |            |           |             |             |           |            |             |
+|`^`|             |            |            |           |             |             |           |            |             |
+|`B`|             |            |            |           |             |             |           |            |             |
+|`E`|             |            |            |           |             |             |           |            |             |
 |`i`|   `a`       | `a`        | `a`        | `a`       | `a`         | `a` <br> `a[b]` | `a` | `a` <br> `a[cb%la]` | `a` <br> `a[b[:]%la]` |
-|``|              |            |            |           |             |             |            |            |             |
-
-
-push `b` <br> push `b[a]` 
+|`î`| _same as `i` <br> but pops the list_  |            |            |           |             |             |            |            |       |
+|``|             |            |            |           |             |             |           |            |             |
 
 ## Notes:
 
