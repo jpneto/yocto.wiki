@@ -1,12 +1,10 @@
-## Blocks
-
 Blocks are yöctọ code surrounded by brackets, `{ code }`
 
 These are associated with block functions, like conditionals and loops.
 
 Blocks allow internal blocks.
 
-### Block Functions
+## Block Functions
 
 |   |  Use      |  Fraction     |  Character  |     List    | Observations  |
 |---|-----------|---------------|-------------|-------------|---------------|
