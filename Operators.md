@@ -9,7 +9,7 @@ _check notes below for table interpretation_
 
 Assuming `a` as top of stack
 
-|   |      Fraction         |   String (1 char)     |         List          |
+|   |      Fraction         |        Character      |         List          |
 |---|-----------------------|-----------------------|-----------------------|
 |`↑`| a+1                   | next char in codebase | Map `↑` a         |
 |`↓`| a-1                   | prev char in codebase | Map `↓` a         |
@@ -20,7 +20,7 @@ Assuming `a` as top of stack
 
 Assuming `b` as the top of the stack, `a` below `b`
 
-|   |  Frac×Frac  |  Frac×Str  |  Str×Frac  |  Str×Str  |  Frac×List |  List×Frac  |  Str×List  |  List×Str  |  List×List  |
+|   |  Frac×Frac  |  Frac×Chr  |  Chr×Frac  |  Chr×Chr  |  Frac×List |  List×Frac  |  Chr×List  |  List×Chr  |  List×List  |
 |---|-------------|------------|------------|-----------|------------|-------------|------------|------------|-------------|
 |`+`|   a+b       | u(a+cb)    | _ibid._    | u(ca+cb)  | M `+a` b   | _ibid._     | M `+ca` b  | _ibid._    | M `+` zip(a,b) |
 |   |             |            |            |           |            |             |            |            |             |
