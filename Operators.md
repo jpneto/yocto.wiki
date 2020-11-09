@@ -23,6 +23,7 @@ Assuming `b` as the top of the stack, `a` below `b`
 |   |  Frac×Frac  |  Frac×Chr  |  Chr×Frac  |  Chr×Chr  |  Frac×List |  List×Frac  |  Chr×List  |  List×Chr  |  List×List  |
 |---|-------------|------------|------------|-----------|------------|-------------|------------|------------|-------------|
 |`+`|   a+b       | u(a+cb)    | u(ca+b)    | u(ca+cb)  | M `+a` b   | M `+b` a    | M `+ca` b  | M `+cb` a  | M `+` zip(a,b) |
+|`-`|   a-b       | u(a-cb)    | u(ca-b)    | u(ca-cb)  | M `-a` b   | M `-b` a    | M `-ca` b  | M `-cb` a  | M `-` zip(a,b) |
 |   |             |            |            |           |            |             |            |            |             |
 
 ## Notes:
