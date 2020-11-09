@@ -7,7 +7,7 @@ _check notes below for table interpretation_
 
 ## Unary Functions (Monads)
 
-Assuming `a` as top of stack
+Assuming `a` as the top of the stack
 
 |   |      Fraction         |        Character      |         List          |
 |---|-----------------------|-----------------------|-----------------------|
