@@ -4,18 +4,27 @@ _check notes below for table interpretation_
 
 |   |      Action           | Observations          |
 |---|-----------------------|-----------------------|
+|`🡔`| pass                  | stack pop             |
+|`🡖`| push size of stack    | size of stack         |
+|`🡗`| stack = []            | clear stack           |
+|`½`| `1/2`                 | push one half         |
 |`ẹ`| `while stack not empty:` <br> &nbsp; `result += pop` <br> `push result` | collapse stack content into a list |
-
-
+|`¶`| pass                  | outputs a newline    |
+|`Ȧ`| `"abc...z"`           | push lowercase alphabet |
+|`Ạ`| `"ABC...Z"`           | push uppercase alphabet |
+|``|           |             |
 
 ## Unary Functions (Monads)
 
 Assuming `a` as the top of the stack
 
-|   |      Fraction         |        Character      |         List          |Observations          |
-|---|-----------------------|-----------------------|-----------------------|-----------------------|
+|   |      Fraction         |        Character      |         List      |Observations          |
+|---|-----------------------|-----------------------|-------------------|-----------------------|
+|`,`| `a`                   | `a`                   | `a`               | output top              |
+|`.`| `a`                   | `a`                   | `a`               | output top and newlines |
 |`↑`| `a`+1                 | next char in codebase | Map `↑` `a`       | successor |
 |`↓`| `a`-1                 | prev char in codebase | Map `↓` `a`       | predecessor |
+|`🡕`| push `a` twice        | _ibid._               | _ibid._           | duplicate top |
 |`!`| Factorial of `a`      | Factorial of `ca`     | Map `!` `a`       | factorial function|
 |`ṗ`| `a`-th prime          | `ca`-th prime         | Map `ṗ` `a`       | get n-th prime|
 |`p`| is `a` prime?         | is `ca` prime?        | Map `p` `a`       | isPrime predicade |
@@ -29,22 +38,28 @@ Assuming `a` as the top of the stack
 |`ḥ`| pass        | pass    | `a[-1]`               | last of list |
 |`ṭ`| pass        | pass    | `a[:-1]`              | init of list |
 |`ḷ`| `1/a` if `a`≠0 else 1 | `a`   | `a[::-1]`     | invert list  |
-|``|         |     |        | |
 
 ## Binary Functions (Dyads)
 
 Assuming `b` as the top of the stack, `a` below `b`
 
-|   |  Frac×Frac  |  Frac×Chr  |  Chr×Frac  |  Chr×Chr  |  Frac×List |  List×Frac  |  Chr×List  |  List×Chr  |  List×List  |
+|`a×b`|Frac×Frac  |  Frac×Chr  |  Chr×Frac  |  Chr×Chr  |  Frac×List |  List×Frac  |  Chr×List  |  List×Chr  |  List×List  |
 |---|-------------|------------|------------|-----------|------------|-------------|------------|------------|-------------|
-|`+`|   a+b       | u(a+cb)    | u(ca+b)    | u(ca+cb)  | M `+a` b   | M `+b` a    | M `+ca` b  | M `+cb` a  | M `+` zip(a,b) |
-|`-`|   a-b       | u(a-cb)    | u(ca-b)    | u(ca-cb)  | M `-a` b   | M `-b` a    | M `-ca` b  | M `-cb` a  | M `-` zip(a,b) |
-|   |             |            |            |           |            |             |            |            |             |
+|`↕`| push `a` <br> push `b` |_ibid._  |_ibid._ |_ibid._ |_ibid._    |_ibid._      |_ibid._     |_ibid._     |_ibid._      |
+|`+`|   `a+b`     | `u(a+cb)`  | `u(ca+b)`  | `u(ca+cb)`| M `+a` `b` | M `+b` `a`  | M `+ca` `b`| M `+cb` `a`| M `+` `zip(a,b)` |
+|`-`|   `a-b`     | `u(a-cb)`  | `u(ca-b)`  | `u(ca-cb)`| M `-a` `b` | M `-b` `a`  | M `-ca` `b`| M `-cb` `a`| M `-` `zip(a,b)` |
+|``|             |            |            |           |             |             |           |            |             |
+|`i`|   `a`       | `a`        | `a`        | `a`       | `a`         | `a` <br> `a[b]` | `a` | `a` <br> `a[cb%la]` | M `b[a]` `zip(a,b)` |
+|``|              |            |            |           |             |             |            |            |             |
+
+
+push `b` <br> push `b[a]` 
 
 ## Notes:
 
 + c(char) is the value of char in the codebase; ca means c(a)
 + u(n) is the char with codebase n; ua means u(a)
++ l(list) is the size of the list; la means l(a)
 + Fraction `x` rounds to `⌊x⌋` when needed as int
 + Predicades push `1` for True, `0` for False
 + `Map op`/`M op` means map operation `op` over elements of String/List (recursively with lists of lists)
