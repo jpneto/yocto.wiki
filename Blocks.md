@@ -8,7 +8,12 @@ Blocks allow internal blocks.
 
 |   |  Use      |  Fraction     |  Character  |     List    | Observations  |
 |---|-----------|---------------|-------------|-------------|---------------|
-|`F`|`a{code}F` | `pop a` <br>`for î = 0..a-1`<br> &nbsp; `push î`<br> &nbsp; `code` |  NA  | `pop a` <br>`for î in a`<br> &nbsp; `push î`<br> &nbsp; `code`| for/for-each loop <br> progress variable `î` can be used inside |
-|`G`|`a{code}G` | `pop a` <br>`for î = a-1..0`<br> &nbsp; `push î`<br> &nbsp; `code` |  NA  | `pop a` <br>`for î in invert(a)`<br> &nbsp; `push î`<br> &nbsp; `code`| inverted for loop <br> progress variable `î` can be used inside |
-|`W`|`a{code}W` | `while pop`<br> &nbsp; `code`<br> |  _ibid._  | _ibid._ |  while loop <br> a non-zero, any Chr & non-empty lists <br> are considered True |
+|`?`|`{code}?` | `if pop`<br> &nbsp; `code` |  _ibid._  | _ibid._| if-then |
+|`⁇`|`{c1}{c2}⁇` | `if pop`<br> &nbsp; `c1`<br>`else`<br> &nbsp; `c2` |  _ibid._  | _ibid._| if-then-else|
+|`F`|`{code}F` | `a = pop` <br>`for ï = 0..a-1`<br> &nbsp; `push ï`<br> &nbsp; `code` |  NA  | `pop a` <br>`for ï in a`<br> &nbsp; `push ï`<br> &nbsp; `code`| for/for-each loop <br> progress variable `ï` can be used inside |
+|`G`|`{code}G` | `a = pop` <br>`for ï = a-1..0`<br> &nbsp; `push ï`<br> &nbsp; `code` |  NA  | `pop a` <br>`for ï in invert(a)`<br> &nbsp; `push ï`<br> &nbsp; `code`| inverted for loop <br> progress variable `ï` can be used inside |
+|`W`|`{code}W` | `while pop`<br> &nbsp; `code`<br> |  _ibid._  | _ibid._ |  while loop  |
 
+Notes:
+
++ A non-zero Fraction, any Character, and non-empty lists are considered True
