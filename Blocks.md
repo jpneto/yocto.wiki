@@ -2,8 +2,6 @@ Blocks are yöctọ code surrounded by brackets, `{ code }`
 
 These are associated with block functions, like conditionals and loops.
 
-Blocks allow internal blocks.
-
 ## Block Functions
 
 |   |  Use      |  Fraction     |  Character  |     List    | Observations  |
@@ -17,3 +15,4 @@ Blocks allow internal blocks.
 Notes:
 
 + A non-zero Fraction, any Character, and non-empty lists are considered True
++ Blocks allow internal blocks
