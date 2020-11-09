@@ -46,10 +46,10 @@ Assuming `b` as the top of the stack, `a` below `b`
 |`a×b`|Frac×Frac  |  Frac×Chr  |  Chr×Frac  |  Chr×Chr  |  Frac×List |  List×Frac  |  Chr×List  |  List×Chr  |  List×List  |
 |---|-------------|------------|------------|-----------|------------|-------------|------------|------------|-------------|
 |`↕`| push `a` <br> push `b` |_ibid._  |_ibid._ |_ibid._ |_ibid._    |_ibid._      |_ibid._     |_ibid._     |_ibid._      |
-|`+`|   `a+b`     | `u(a+cb)`  | `u(ca+b)`  | `u(ca+cb)`| M `+a` `b` | M `+b` `a`  | M `+ca` `b`| M `+cb` `a`| M `+` `zip(a,b)` |
-|`-`|   `a-b`     | `u(a-cb)`  | `u(ca-b)`  | `u(ca-cb)`| M `-a` `b` | M `-b` `a`  | M `-ca` `b`| M `-cb` `a`| M `-` `zip(a,b)` |
+|`+`|   `a+b`     | `u.a+cb`  | `u.ca+b`  | `u.ca+cb`| M `+a` `b` | M `+b` `a`  | M `+ca` `b`| M `+cb` `a`| M `+` `zip(a,b)` |
+|`-`|   `a-b`     | `u.a-cb`  | `u.ca-b`  | `u.ca-cb`| M `-a` `b` | M `-b` `a`  | M `-ca` `b`| M `-cb` `a`| M `-` `zip(a,b)` |
 |``|             |            |            |           |             |             |           |            |             |
-|`i`|   `a`       | `a`        | `a`        | `a`       | `a`         | `a` <br> `a[b]` | `a` | `a` <br> `a[cb%la]` | M `b[a]` `zip(a,b)` |
+|`i`|   `a`       | `a`        | `a`        | `a`       | `a`         | `a` <br> `a[b]` | `a` | `a` <br> `a[cb%la]` | `a` <br> `a[b[:]%la]` |
 |``|              |            |            |           |             |             |            |            |             |
 
 
