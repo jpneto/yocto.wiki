@@ -22,8 +22,8 @@ Assuming `a` as the top of the stack
 |---|-----------------------|-----------------------|-------------------|-----------------------|
 |`,`| `a`                   | `a`                   | `a`               | output top              |
 |`.`| `a`                   | `a`                   | `a`               | output top and newlines |
-|`↑`| `a`+1                 | next char in codebase | Map `↑` `a`       | successor |
-|`↓`| `a`-1                 | prev char in codebase | Map `↓` `a`       | predecessor |
+|`↑`| `a`+1                 | Map `↑` `a`           | Map `↑` `a`       | successor |
+|`↓`| `a`-1                 | Map `↓` `a`           | Map `↓` `a`       | predecessor |
 |`🡕`| push `a` twice        | _ibid._               | _ibid._           | duplicate top |
 |`!`| Factorial of `a`      | Factorial of `ca`     | Map `!` `a`       | factorial function|
 |`ṗ`| `a`-th prime          | `ca`-th prime         | Map `ṗ` `a`       | get n-th prime|
@@ -48,24 +48,25 @@ Assuming `a` as the top of the stack
 
 Assuming `b` as the top of the stack, `a` below `b`
 
-|`a×b`|Frac×Frac  |  Frac×Chr  |  Chr×Frac  |  Chr×Chr  |  Frac×List |  List×Frac  |  Chr×List  |  List×Chr  |  List×List  |
-|---|-------------|------------|------------|-----------|------------|-------------|------------|------------|-------------|
-|`↕`| push `a` <br> push `b` |_ibid._  |_ibid._ |_ibid._ |_ibid._    |_ibid._      |_ibid._     |_ibid._     |_ibid._      |
-|`+`|   `a+b`     | `u.a+cb`  | `u.ca+b`  | `u.ca+cb`| M `+a` `b` | M `+b` `a`  | M `+ca` `b`| M `+cb` `a`| M `+` `zip(a,b)` |
-|`-`|   `a-b`     | `u.a-cb`  | `u.ca-b`  | `u.ca-cb`| M `-a` `b` | M `-b` `a`  | M `-ca` `b`| M `-cb` `a`| M `-` `zip(a,b)` |
-|`*`|             |            |            |           |             |             |           |            |             |
-|`÷`|             |            |            |           |             |             |           |            |             |
-|`%`|             |            |            |           |             |             |           |            |             |
-|`/`|             |            |            |           |             |             |           |            |             |
-|`^`|             |            |            |           |             |             |           |            |             |
-|`B`|             |            |            |           |             |             |           |            |             |
-|`E`|             |            |            |           |             |             |           |            |             |
+|`a×b`|Frac×Frac  |  Frac×Str  |  Str×Frac  |  Str×Str  |  Frac×List  | List×Frac   |  Str×List  |  List×Str  |  List×List  |
+|---|-------------|------------|------------|-----------|-------------|-------------|------------|------------|-------------|
+|`↕`| push `a` <br> push `b` |_ibid._  |_ibid._ |_ibid._|_ibid._      |_ibid._      |_ibid._     |_ibid._     |_ibid._      |
+|`+`|   `a+b`     | M `a+` `b` | M `+b` `a` | `ab`      | M `a+` `b ` | M `+b` `a`  | M `a+` `b` | M `+b` `a` | M `+` `zip(a,b)` |
+|`-`|   `a-b`     | M `-a` `b` | M `-b` `a` | M `ca-cb` <br> `zip(a,b)` | M `a-` `b`  | M `-b` `a`  | M `a-` `b`| M `-b` `a`| M `-` `zip(a,b)` |
+|`*`|   `a*b`     |  `bbb...b` |  `aaa...a` |  `a×b`    | M `a*` `b`  | M `*b` `a`  | M `a*` `b` |  M `*b` `a`| M `*` `zip(a,b)` |
+|`÷`|             |            |            |           |             |             |            |            |             |
+|`%`|             |            |            |           |             |             |            |            |             |
+|`/`|             |            |            |           |             |             |            |            |             |
+|`^`|             |            |            |           |             |             |            |            |             |
+|`B`|             |            |            |           |             |             |            |            |             |
+|`E`|             |            |            |           |             |             |            |            |             |
 |`i`|   `a`       | `a`        | `a`        | `a`       | `a`         | `a` <br> `a[b]` | `a` | `a` <br> `a[cb%la]` | `a` <br> `a[b[:]%la]` |
 |`î`| _same as `i` <br> but pops the list_  |            |            |           |             |             |            |            |       |
 |``|             |            |            |           |             |             |           |            |             |
 
 ## Notes:
 
++ Operator `×` is the cartesian product
 + c(char) is the value of char in the codebase; ca means c(a)
 + u(n) is the char with codebase n; ua means u(a)
 + l(list) is the size of the list; la means l(a)
