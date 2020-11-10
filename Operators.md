@@ -18,7 +18,7 @@ _check notes below for table interpretation_
 
 Assuming `a` as the top of the stack
 
-|   |      Fraction         |        Character      |         List      |Observations          |
+|   |      Fraction         |        String         |         List      |Observations          |
 |---|-----------------------|-----------------------|-------------------|-----------------------|
 |`,`| `a`                   | `a`                   | `a`               | output top              |
 |`.`| `a`                   | `a`                   | `a`               | output top and newlines |
