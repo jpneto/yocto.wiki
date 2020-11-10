@@ -58,7 +58,7 @@ Assuming `b` as the top of the stack, `a` below `b`
 |`%`|             |            |            |           |             |             |            |            |             |
 |`/`|             |            |            |           |             |             |            |            |             |
 |`^`|             |            |            |           |             |             |            |            |             |
-|`B`|             |            |            |           |             |             |            |            |             |
+|`B`<br>change base| `int(a,b)`|`[int(a,bi)]`| `int(a,b)`|`[int(a,bi)]`|`[int(a,bi)]`|`[int(ai,b)]`|M `aB` `b`  |`[int(ai,b)]`|M `B` `zip(a,b)`|
 |`E`|             |            |            |           |             |             |            |            |             |
 |`i`|   `a`       | `a`        | `a`        | `a`       | `a`         | `a` <br> `a[b]` | `a` | `a` <br> `a[cb%la]` | `a` <br> `a[b[:]%la]` |
 |`î`| _same as `i` <br> but pops the list_  |            |            |           |             |             |            |            |       |
