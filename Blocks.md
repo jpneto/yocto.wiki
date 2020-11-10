@@ -4,7 +4,7 @@ These are associated with block functions, like conditionals and loops.
 
 ## Block Functions
 
-|   |  Use      |  Fraction     |  Character  |     List    | Observations  |
+|   |  Use      |  Fraction     |  String     |     List    | Observations  |
 |---|-----------|---------------|-------------|-------------|---------------|
 |`?`|`{code}?` | `if pop`<br> &nbsp; `code` |  _ibid._  | _ibid._| if-then |
 |`⁇`|`{c1}{c2}⁇` | `if pop`<br> &nbsp; `c1`<br>`else`<br> &nbsp; `c2` |  _ibid._  | _ibid._| if-then-else|
@@ -14,5 +14,5 @@ These are associated with block functions, like conditionals and loops.
 
 Notes:
 
-+ A non-zero Fraction, any Character, and non-empty lists are considered True
++ A non-zero Fraction, any non-empty string, and non-empty lists are considered True
 + Blocks allow internal blocks
