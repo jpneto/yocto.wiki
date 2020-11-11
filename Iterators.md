@@ -7,3 +7,5 @@ Using iterator `ẉ` we are able to iterate thru the list
 Eg: `'3┅ẇ 5{ẉ,}R'` outputs `1 2 3 1 2`
 
 To apply an iterator only variables `wyz` can be used.
+
+Notice that `w` still has the entire list, so `w,` outputs `[1,2,3]`
