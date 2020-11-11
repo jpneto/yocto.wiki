@@ -26,7 +26,7 @@ Assuming `a` as the top of the stack
 |`↑`| `a`+1                 | Map `↑` `a`           | Map `↑` `a`       | successor               |
 |`↓`| `a`-1                 | Map `↓` `a`           | Map `↓` `a`       | predecessor             |
 |`🡕`| push `a` twice        | _ibid._               | _ibid._           | duplicate top           |
-|`E`<br> scientific<br>notation|  `10**a`           |  Map `10**` `ca`  | Map `10**` `a`          |
+|`E`|  `10**a`              |  Map `10**` `ca`      | Map `10**` `a`    | scientific notation     |
 |`!`| Factorial of `a`      | Factorial of `ca`     | Map `!` `a`       | factorial function      |
 |`ṗ`| `a`-th prime          | `ca`-th prime         | Map `ṗ` `a`       | get n-th prime          |
 |`p`| is `a` prime?         | is `ca` prime?        | Map `p` `a`       | isPrime predicade       |
