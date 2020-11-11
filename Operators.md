@@ -31,7 +31,7 @@ Assuming `a` as the top of the stack
 |`ṗ`| `a`-th prime          | `ca`-th prime         | Map `ṗ` `a`       | get n-th prime          |
 |`p`| is `a` prime?         | is `ca` prime?        | Map `p` `a`       | isPrime predicade       |
 |`l`| 1                     | 1                     | length of `a`     | length of data          |
-|`L`| [`a`]                 | `a`                   | Map `L` `a`       | make list of top        |
+|`L`| [`a`]                 | M `L` `a`             | Map `L` `a`       | make list from top      |
 |`…`| [0,1,...,`↓a`]       | ['a',..., `↓a`] if `a` lowercase<br>['A',...,`↓a`] if `a` uppercase<br> ['0',...,`↓a`] if `a` is digit | Map `…` `a` | range from 0 to `a` exclusive|
 |`┅`| [1,...,`a`]           | ['a',...,`a`] if `a` lowercase<br>['A',...,`a`] if `a` uppercase<br> ['1',...,`a`] if `a` is digit | Map `┅` `a` | range from 1 to `a` inclusive|
 |`ė`| `a`                   | `a`                   | `for x in a` <br> &nbsp; `push a`    | split list into single elements |
