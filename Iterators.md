@@ -1,9 +1,9 @@
-An iterator connects to a variable with a list and cycles thru its elements.
+An iterator connects to a variable assigned to a list or string and is able to cycle thru its elements/characters.
 
-A variable to be used with an iterator must be associated with one of these letters: `wyz` 
+Eg: `3┅ẇ` defines variable `w` initializing it with list `[1,2,3]`
 
-Eg: `"abcd" ẇ` defines variable `w` initializing it with string `"abc"`
+Using iterator `ẉ` we are able to iterate thru the list
 
-Now, if we call `w` using iterator 
+Eg: `'3┅ẇ 5{ẉ,}R'` outputs `1 2 3 1 2`
 
-
+To apply an iterator only variables `wyz` can be used.
