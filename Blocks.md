@@ -10,6 +10,7 @@ These are associated with block functions, like conditionals and loops.
 |`⁇`|`{c1}{c2}⁇` | `if pop`<br> &nbsp; `c1`<br>`else`<br> &nbsp; `c2` |  _ibid._  | _ibid._| if-then-else|
 |`F`|`{code}F` | `a = pop` <br>`for ï = 0..a-1`<br> &nbsp; `push ï`<br> &nbsp; `code` |  NA  | `pop a` <br>`for ï in a`<br> &nbsp; `push ï`<br> &nbsp; `code`| for/for-each loop <br> progress variable `ï` can be used inside |
 |`G`|`{code}G` | `a = pop` <br>`for ï = a-1..0`<br> &nbsp; `push ï`<br> &nbsp; `code` |  NA  | `pop a` <br>`for ï in invert(a)`<br> &nbsp; `push ï`<br> &nbsp; `code`| inverted for loop <br> progress variable `ï` can be used inside |
+|`R`|`{code}R` | `a = pop` <br>`repeat a`<br> &nbsp; `code` |  NA  | `a = pop` <br>`repeat a`<br> &nbsp; `code` | same as for but<br> with no progress variable |
 |`W`|`{code}W` | `while pop`<br> &nbsp; `code`<br> |  _ibid._  | _ibid._ |  while loop  |
 
 Notes:
