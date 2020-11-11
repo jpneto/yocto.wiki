@@ -9,27 +9,29 @@ _check notes below for table interpretation_
 |`🡗`| stack = []            | clear stack           |
 |`½`| `1/2`                 | push one half         |
 |`ẹ`| `while stack not empty:` <br> &nbsp; `result += pop` <br> `push result` | collapse stack content into a list |
-|`¶`| pass                  | outputs a newline    |
-|`Ȧ`| `"abc...z"`           | push lowercase alphabet |
-|`Ạ`| `"ABC...Z"`           | push uppercase alphabet |
+|`¶`| pass                  | outputs a newline     |
+|`Ạ`| `"abc...z"`           | push lowercase alphabet |
+|`Ȧ`| `"ABC...Z"`           | push uppercase alphabet |
+|`Ḍ`| `"0123456789"`        | push digits |
 |``|           |             |
 
 ## Unary Functions (Monads)
 
 Assuming `a` as the top of the stack
 
-|   |      Fraction         |        String         |         List      |Observations          |
-|---|-----------------------|-----------------------|-------------------|-----------------------|
+|   |      Fraction         |        String         |         List      |Observations             |
+|---|-----------------------|-----------------------|-------------------|-------------------------|
 |`,`| `a`                   | `a`                   | `a`               | output top              |
 |`.`| `a`                   | `a`                   | `a`               | output top and newlines |
-|`↑`| `a`+1                 | Map `↑` `a`           | Map `↑` `a`       | successor |
-|`↓`| `a`-1                 | Map `↓` `a`           | Map `↓` `a`       | predecessor |
-|`🡕`| push `a` twice        | _ibid._               | _ibid._           | duplicate top |
-|`!`| Factorial of `a`      | Factorial of `ca`     | Map `!` `a`       | factorial function|
-|`ṗ`| `a`-th prime          | `ca`-th prime         | Map `ṗ` `a`       | get n-th prime|
-|`p`| is `a` prime?         | is `ca` prime?        | Map `p` `a`       | isPrime predicade |
-|`l`| 1                     | 1                     | length of `a`     | length of data |
-|`L`| [`a`]                 | `a`                   | Map `L` `a`       | make list of top |
+|`↑`| `a`+1                 | Map `↑` `a`           | Map `↑` `a`       | successor               |
+|`↓`| `a`-1                 | Map `↓` `a`           | Map `↓` `a`       | predecessor             |
+|`🡕`| push `a` twice        | _ibid._               | _ibid._           | duplicate top           |
+|`E`<br> scientific<br>notation|  `10**a`           |  Map `10**` `ca`  | Map `10**` `a`          |
+|`!`| Factorial of `a`      | Factorial of `ca`     | Map `!` `a`       | factorial function      |
+|`ṗ`| `a`-th prime          | `ca`-th prime         | Map `ṗ` `a`       | get n-th prime          |
+|`p`| is `a` prime?         | is `ca` prime?        | Map `p` `a`       | isPrime predicade       |
+|`l`| 1                     | 1                     | length of `a`     | length of data          |
+|`L`| [`a`]                 | `a`                   | Map `L` `a`       | make list of top        |
 |`…`| [0,1,...,`↓a`]       | ['a',..., `↓a`] if `a` lowercase<br>['A',...,`↓a`] if `a` uppercase<br> ['0',...,`↓a`] if `a` is digit | Map `…` `a` | range from 0 to `a` exclusive|
 |`┅`| [1,...,`a`]           | ['a',...,`a`] if `a` lowercase<br>['A',...,`a`] if `a` uppercase<br> ['1',...,`a`] if `a` is digit | Map `┅` `a` | range from 1 to `a` inclusive|
 |`ė`| `a`                   | `a`                   | `for x in a` <br> &nbsp; `push a`    | split list into single elements |
@@ -54,12 +56,11 @@ Assuming `b` as the top of the stack, `a` below `b`
 |`+`|   `a+b`     | M `a+` `b` | M `+b` `a` | `ab`      | M `a+` `b ` | M `+b` `a`  | M `a+` `b` | M `+b` `a` | M `+` `zip(a,b)` |
 |`-`|   `a-b`     | M `-a` `b` | M `-b` `a` | M `ca-cb` <br> `zip(a,b)` | M `a-` `b`  | M `-b` `a`  | M `a-` `b`| M `-b` `a`| M `-` `zip(a,b)` |
 |`*`|   `a*b`     |  `bbb...b` |  `aaa...a` |  `a×b`    | M `a*` `b`  | M `*b` `a`  | M `a*` `b` |  M `*b` `a`| M `*` `zip(a,b)` |
-|`÷`|             |            |            |           |             |             |            |            |             |
-|`%`|             |            |            |           |             |             |            |            |             |
-|`/`|             |            |            |           |             |             |            |            |             |
-|`^`|             |            |            |           |             |             |            |            |             |
+|`÷`| `a//b`|M `a//`<br> &nbsp; (M `c` `b`) | M `//b`<br> &nbsp; (M `c` `a`) | M `//` zip(ca,cb) |M `a//` `b ` | M `//b` `a` |   M `a//` `b` | M `//b` `a` |M `//` `zip(a,b)` |
+|`%`| `a%b`|M `a%`<br> &nbsp; (M `c` `b`) | M `%b`<br> &nbsp; (M `c` `a`) | M `%` zip(ca,cb) |M `a%` `b ` | M `%b` `a` |   M `a%` `b` | M `%b` `a` |M `&` `zip(a,b)` |
+|`/`| `a/b` | M `a/` `cb`| M `/b` `ca`| M `/` `zip(a,b)` | M `a/` `b`  |  M `/b` `a` | M `a/` `b` | M `/b` `a` |M `/` `zip(a,b)`|
+|`^`| `a**b` | M `a**` `cb`| M `**b` `ca`| M `**` `zip(a,b)` | M `a**` `b`  |  M `**b` `a` | M `a**` `b` | M `**b` `a` |M `**` `zip(a,b)`|
 |`B`<br>change base| `int(a,b)`|`[int(a,bi)]`| `int(a,b)`|`[int(a,bi)]`|`[int(a,bi)]`|`[int(ai,b)]`|M `aB` `b`  |`[int(ai,b)]`|M `B` `zip(a,b)`|
-|`E`|             |            |            |           |             |             |            |            |             |
 |`i`|   `a`       | `a`        | `a`        | `a`       | `a`         | `a` <br> `a[b]` | `a` | `a` <br> `a[cb%la]` | `a` <br> `a[b[:]%la]` |
 |`î`| _same as `i` <br> but pops the list_  |            |            |           |             |             |            |            |       |
 |``|             |            |            |           |             |             |           |            |             |
