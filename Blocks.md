@@ -11,7 +11,8 @@ These are associated with block functions, like conditionals and loops.
 |`F`|`{code}F` | `a = pop` <br>`for ï = 0..a-1`<br> &nbsp; `push ï`<br> &nbsp; `code` |  NA  | `pop a` <br>`for ï in a`<br> &nbsp; `push ï`<br> &nbsp; `code`| for/for-each loop <br> progress variable `ï` can be used inside |
 |`G`|`{code}G` | `a = pop` <br>`for ï = a-1..0`<br> &nbsp; `push ï`<br> &nbsp; `code` |  NA  | `pop a` <br>`for ï in invert(a)`<br> &nbsp; `push ï`<br> &nbsp; `code`| inverted for loop <br> progress variable `ï` can be used inside |
 |`R`|`{code}R` | `a = pop` <br>`repeat a`<br> &nbsp; `code` |  NA  | `a = pop` <br>`repeat la`<br> &nbsp; `code` | same as for but<br> with no progress variable |
-|`W`|`{code}W` | `while pop`<br> &nbsp; `code`<br> |  _ibid._  | _ibid._ |  while loop  |
+|`W`|`{code}W` | `while pop`<br> &nbsp; `code` |  _ibid._  | _ibid._ |  while loop  |
+|`Y`|`{code}Y` | `a = top` <br> `do`<br> &nbsp; `code`<br> `while top≠a` |  _ibid._  | _ibid._ |  fixed-point loop  |
 
 Notes:
 
