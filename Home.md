@@ -6,4 +6,4 @@ Yöctọ is stack-based like [05AB1E](https://github.com/Adriandmen/05AB1E/), [G
 
 The language has three types: Fractions, Strings and Lists and uses a custom [codepage](https://github.com/jpneto/yocto/wiki/Codepage).
 
-_language and wiki still in pre-alpha stage_
+_language and wiki still in beta stage_
