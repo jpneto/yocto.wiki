@@ -2,7 +2,7 @@ Functionals are high-order functions, i.e., functions with functions as paramete
 
 Yöctọ includes the following functionals:
 
-+ **Map** maps an unary function over a list of elements, so `map f [x1,...xn]` results in [f(x1),...,f(xn)]`
++ **Map** maps an unary function over a list of elements, so `map f [x1,...xn]` results in `[f(x1),...,f(xn)]`
 
 Use: `list id Ṁ` where `id` is the function identifier (at which line is the function)
 
