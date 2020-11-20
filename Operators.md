@@ -70,6 +70,10 @@ Assuming `b` as the top of the stack, `a` below `b`
 |`c`| `ab`<br> _concatenate_   | `ab` | `ab` | `ab` |M `a`c `b ` | M c`b` `a` |   M `a`c `b` | M c`b` `a` | `ab` |
 |``|             |            |            |           |             |             |           |            |             |
 
+## Ternary Functions (Triads)
+
+Operator `V` performs vectorized assignment. Use: `values indices newValue V` goes thru all valid indices of values and assign newValue (if newValue is a list, the operator cycles thru its elements if needed). Values and indices must be lists.
+
 ## Notes:
 
 + `c` maps char to its codebase; `ca` means `c(a)`
