@@ -32,7 +32,7 @@ Assuming `a` as the top of the stack
 |`ṗ`| `a`-th prime          | `ca`-th prime         | Map `ṗ` `a`       | get n-th prime          |
 |`p`| is `a` prime?         | is `ca` prime?        | Map `p` `a`       | isPrime predicade       |
 |`l`| 1                     | 1                     | length of `a`     | length of data          |
-|`L`| [`a`]                 | M `L` `a`             | Map `L` `a`       | make list from top      |
+|`L`| [`a`]                 | [`a`]                 | Map `L` `a`       | make list from top      |
 |`…`| [0,1,...,`↓a`]       | ['a',..., `↓a`] if `a` lowercase<br>['A',...,`↓a`] if `a` uppercase<br> ['0',...,`↓a`] if `a` is digit | Map `…` `a` | range from 0 to `a` exclusive|
 |`┅`| [1,...,`a`]           | ['a',...,`a`] if `a` lowercase<br>['A',...,`a`] if `a` uppercase<br> ['1',...,`a`] if `a` is digit | Map `┅` `a` | range from 1 to `a` inclusive|
 |`ė`| `a`                   | `a`                   | `for x in a` <br> &nbsp; `push a`    | split list into single elements |
@@ -56,7 +56,7 @@ Assuming `b` as the top of the stack, `a` below `b`
 |`↕`| push `a` <br> push `b` |_ibid._  |_ibid._ |_ibid._|_ibid._      |_ibid._      |_ibid._     |_ibid._     |_ibid._      |
 |`+`|   `a+b`     | M `a+` `b` | M `+b` `a` | `ab`      | M `a+` `b ` | M `+b` `a`  | M `a+` `b` | M `+b` `a` | M `+` `zip(a,b)` |
 |`-`|   `a-b`     | M `-a` `b` | M `-b` `a` | M `ca-cb` <br> `zip(a,b)` | M `a-` `b`  | M `-b` `a`  | M `a-` `b`| M `-b` `a`| M `-` `zip(a,b)` |
-|`*`|   `a*b`     |  `bbb...b` |  `aaa...a` |  `a×b`    | M `a*` `b`  | M `*b` `a`  | M `a*` `b` |  M `*b` `a`| M `*` `zip(a,b)` |
+|`*`|   `a*b`     |`[b,...,b]` |`[a,...,a]` |  `a×b`    | M `a*` `b`  | M `*b` `a`  | M `a*` `b` |  M `*b` `a`| M `*` `zip(a,b)` |
 |`÷`| `a//b`|M `a//`<br> &nbsp; (M `c` `b`) | M `//b`<br> &nbsp; (M `c` `a`) | M `//` zip(ca,cb) |M `a//` `b ` | M `//b` `a` |   M `a//` `b` | M `//b` `a` |M `//` `zip(a,b)` |
 |`%`| `a%b`|M `a%`<br> &nbsp; (M `c` `b`) | M `%b`<br> &nbsp; (M `c` `a`) | M `%` zip(ca,cb) |M `a%` `b ` | M `%b` `a` |   M `a%` `b` | M `%b` `a` |M `&` `zip(a,b)` |
 |`/`| `a/b` | M `a/` `cb`| M `/b` `ca`| M `/` `zip(a,b)` | M `a/` `b`  |  M `/b` `a` | M `a/` `b` | M `/b` `a` |M `/` `zip(a,b)`|
@@ -67,6 +67,7 @@ Assuming `b` as the top of the stack, `a` below `b`
 |`\|`| `a or b`    |M `a\|`<br> &nbsp; (M `c` `b`) | M `\|b`<br> &nbsp; (M `c` `a`) | M `\|` zip(ca,cb) |M `a\|` `b ` | M `\|b` `a` |   M `a\|` `b` | M `\|b` `a` |M `\|` `zip(a,b)` |
 |`&`| `a and b`   |M `a&`<br> &nbsp; (M `c` `b`) | M `&b`<br> &nbsp; (M `c` `a`) | M `&` zip(ca,cb) |M `a&` `b ` | M `&b` `a` |   M `a&` `b` | M `&b` `a` |M `&` `zip(a,b)` |
 |`⊻`| `a xor b`   |M `a⊻`<br> &nbsp; (M `c` `b`) | M `⊻b`<br> &nbsp; (M `c` `a`) | M `⊻` zip(ca,cb) |M `a⊻` `b ` | M `⊻b` `a` |   M `a⊻` `b` | M `⊻b` `a` |M `⊻` `zip(a,b)` |
+|`c`| `ab`<br> _concatenate_   | `ab` | `ab` | `ab` |M `a`c `b ` | M c`b` `a` |   M `a`c `b` | M c`b` `a` | `ab` |
 |``|             |            |            |           |             |             |           |            |             |
 
 ## Notes:
