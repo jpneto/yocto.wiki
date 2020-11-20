@@ -44,6 +44,7 @@ Assuming `a` as the top of the stack
 |`Ḷ`| `for i in range(a)` <br> &nbsp; `result += pop` <br> `push result`  | --   | --     | pops `a` elems from stack <br> and list them |
 |`ȧ`| `b.insert(0,a)` <br> `push b`  | _ibid._   | _ibid._  | add element at list's head |
 |`ạ`| `b.append(a)` <br> `push b`  | _ibid._   | _ibid._  | add element at list's end |
+|`o`| `M c` digits  | `M c` letters   | sum `M o a`  | convert to codebase values |
 |`Σ`| sum digits `a`  | sum `M c a`   | sum `M Σ a`  | sum elements |
 |``|   |    |      |  |
 
