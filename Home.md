@@ -8,7 +8,7 @@ As a Hello World example, here is the Yöctọ program to compute [FizzBuzz](htt
 
 `Lw*` <br> `3%¬` <br> `5%¬` <br> `3%¹5%&` <br> `c` <br> `2Eẇw┅ẋ"Fizz"λ0x2Ṁ*"Buzz"λ0x1Ṁ*4Żx3Ċ4Ż`
 
-Another solution (51 bytes) uses vectorizes assignment,
+Another solution (51 bytes) uses vectorized assignment,
 
 `3*` <br> `5*` <br> `15*` <br> `101…ẇww0Ṁ"Fizz"Vw1Ṁ"Buzz"Vw2Ṁ"FizzBuzz"Vṫ`
 
