@@ -4,8 +4,8 @@ Yöctọ is stack-based like [05AB1E](https://github.com/Adriandmen/05AB1E/), [G
 
 The language has three types: Fractions, Strings and Lists and uses a custom [codepage](https://github.com/jpneto/yocto/wiki/Codepage).
 
-As a Hello World example, here is the Yöctọ program to compute [FizzBuzz](https://codegolf.stackexchange.com/questions/58615/)
+As a Hello World example, here is the Yöctọ program to compute [FizzBuzz](https://codegolf.stackexchange.com/questions/58615/), for a total of 58 bytes (newlines included),
 
-`Lw*` <br> `3%¬` <br> `5%¬` <br> `3%¹5%&` <br> `c` <br> `ẇw┅ẋ"Fizz"λ0x2Ṁ*"Buzz"λ0x1Ṁ*4Żx3Ċ4Ż`
+`Lw*` <br> `3%¬` <br> `5%¬` <br> `3%¹5%&` <br> `c` <br> `2Eẇw┅ẋ"Fizz"λ0x2Ṁ*"Buzz"λ0x1Ṁ*4Żx3Ċ4Ż`
 
 Check wiki for details on the use of these operators.
