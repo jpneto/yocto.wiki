@@ -12,7 +12,8 @@ _check notes below for table interpretation_
 |`¶`| pass                  | outputs a newline     |
 |`Ạ`| `"abc...z"`           | push lowercase alphabet |
 |`Ȧ`| `"ABC...Z"`           | push uppercase alphabet |
-|`Ḍ`| `"0123456789"`        | push digits |
+|`Ḍ`| `"0123456789"`        | push digits             |
+|`Ø`| `[""]`                | list with empty string  |
 |``|           |             |
 
 ## Unary Functions (Monads)
