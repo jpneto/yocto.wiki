@@ -47,6 +47,10 @@ Assuming `a` as the top of the stack
 |`ạ`| `b.append(a)` <br> `push b`  | _ibid._   | _ibid._  | add element at list's end |
 |`o`| `M c` digits  | `M c` letters   | sum `M o a`  | convert to codebase values |
 |`Σ`| sum digits `a`  | sum `M c a`   | sum `M Σ a`  | sum elements |
+|`Π`| prod digits `a`  | prod `M c a`   | prod `M Σ a`  | prod elements |
+|`Π`| prod digits `a`  | prod `M c a`   | prod `M Σ a`  | prod elements |
+|`∧`| forall digits `a`≠0  | forall letters≠'0'  | forall `M ∧ a`  | forall |
+|`∨`| exists digits `a`≠0  | exists letters≠'0'  | exists `M ∨ a`  | exists |
 |``|   |    |      |  |
 
 
@@ -71,6 +75,7 @@ Assuming `b` as the top of the stack, `a` below `b`
 |`&`| `a and b`   |M `a&`<br> &nbsp; (M `c` `b`) | M `&b`<br> &nbsp; (M `c` `a`) | M `&` zip(ca,cb) |M `a&` `b ` | M `&b` `a` |   M `a&` `b` | M `&b` `a` |M `&` `zip(a,b)` |
 |`⊻`| `a xor b`   |M `a⊻`<br> &nbsp; (M `c` `b`) | M `⊻b`<br> &nbsp; (M `c` `a`) | M `⊻` zip(ca,cb) |M `a⊻` `b ` | M `⊻b` `a` |   M `a⊻` `b` | M `⊻b` `a` |M `⊻` `zip(a,b)` |
 |`c`| `ab`<br> _concatenate_   | `ab` | `ab` | `ab` |M `a`c `b ` | M c`b` `a` |   M `a`c `b` | M c`b` `a` | `ab` |
+|`ŀ`| digits of `a`<br>not in `b`   | _ibid_ | _ibid_ | _ibid_ |M `aŀ` `b ` | M `ŀb` `a` |   M `aŀ` `b` | M `ŀb` `a` | list<br>difference |
 |``|             |            |            |           |             |             |           |            |             |
 
 ## Ternary Functions (Triads)
