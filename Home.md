@@ -6,7 +6,7 @@ The language has three types: Fractions, Strings and Lists and uses a custom [co
 
 As a Hello World example, here is the Yöctọ program to compute [FizzBuzz](https://codegolf.stackexchange.com/questions/58615/), for a total of 58 bytes (newlines included),
 
-`Lw*` <br> `3%¬` <br> `5%¬` <br> `3%¹5%&` <br> `c` <br> `2Eẇw┅ẋ"Fizz"λ0x2Ṁ*"Buzz"λ0x1Ṁ*4Żx3Ċ4Ż`
+`Lw*` <br> `3%¬` <br> `5%¬` <br> `3%¹5%&` <br> `c` <br> `2Eẇw┅ẋ"Fizz"λ0x1Ṁ*"Buzz"λ0x2Ṁ*4Żx3Ċ4Ż`
 
 Another solution (51 bytes) uses vectorized assignment,
 
