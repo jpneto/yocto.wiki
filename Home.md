@@ -12,4 +12,8 @@ Another solution (51 bytes) uses vectorized assignment,
 
 `3*` <br> `5*` <br> `15*` <br> `101…ẇww0Ṁ"Fizz"Vw1Ṁ"Buzz"Vw2Ṁ"FizzBuzz"Vṫ`
 
+Another solution with just 34 bytes:
+
+`3%¹5%&` <br> `c` <br> `2E┅0ĊØ2*"Fizz"ạ34*1ŻØ4*"Buzz"ạ34*1Ż`
+
 Check wiki for details on the use of these operators.
