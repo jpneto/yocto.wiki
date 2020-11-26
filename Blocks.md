@@ -1,6 +1,6 @@
 Blocks are yöctọ code surrounded by brackets, `{ code }`.
 
-There is also an alternative syntax when blocks are just on char, use a backtick: `c
+There is also an alternative syntax when blocks are just on char, use an umlaut: `¨`
 
 These are associated with block functions, like conditionals and loops.
 
